@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Артур Середа — музикант</title>
+  
+  <!-- Font Awesome для іконок -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .hero {
+      position: relative;
+      height: 100vh;
+      background: url('https://yt3.ggpht.com/XlbXoZv97MIYplRSzCSEH5zS2CRR-PRKq4JADzFMwBHlcCyOUEQUDy8goV2SLASVeBKbNkqt0A=s600-c-k-c0x00ffffff-no-rj-rp-mo') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: red;
+      text-align: center;
+    }
+     p {
+      font-size: 1.1rem;
+      color: #ddd;
+      margin-bottom: 30px;
+    }
+    .links a {
+      display: block;
+      background: #4f46e5;
+      color: white;
+      padding: 12px 20px;
+      margin: 10px auto;
+      max-width: 300px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .links a:hover {
+      background: #6366f1;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="links">
+    <p>Артур Середа/Artur Wednesdey
+Музикант • Автор • Викладач — за 3 дні навчу створювати пісні у будь якому стилі!</p>
+     <!-- Посилання на композиції -->
+    <div class="links">
+      <a href="http://www.youtube.com/@Artur_Sereda" target="_blank">🎥 Мій YouTube</a>
+      <a href="<a href="http://www.youtube.com/channel/UCWAr7fNNkWMp_WWhnaczQWg" target="_blank">🎥 Мій YouTube English</a>
+
+      <a href="https://www.tiktok.com/@art75782?is_from_webapp=1&sender_device=pc" target="_blank">🎧 TikTok</a>
+      <a href="https://open.spotify.com/artist/01hmfjR4kiZIWPxsDkk8PE?si=e9r0gga6Rg6i7tFrgHeIiw" target="_blank">🎵 Spotify</a>
+    </div>
+
+    <!-- Контакти -->
+    <div class="links">
+      <a href="https://music.apple.com/us/artist/artur-wednesday/1830682240" target="_blank">🍏 Apple Music</a>
+      <a href="a.sereda.v@gmail.com">✉️ Email</a>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- Далі можеш вставляти основний контент (про курс, пакети тощо) -->
+
+</body>
+</html>
